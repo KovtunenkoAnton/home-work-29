@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.github
+tests
+Dockerfile
+.dockerignore
+*.md
+.env*
+.DS_Store
+*.tsbuildinfo
+eslint.config.mjs
