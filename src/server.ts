@@ -8,7 +8,7 @@ const start = async (): Promise<void> => {
 
   const app = createApp(createRouters());
   const server = app.listen(config.port, () => {
-    console.log('Сервак стартанул, база рванула');
+    console.log(`Сервак стартанул на порту ${config.port}, база рванула`);
   });
 
   process.on('SIGTERM', () => {
